@@ -2,3 +2,9 @@ numpy
 scikit-learn
 python-dotenv
 ollama
+langchain-community
+langchain-ollama
+chromadb
+tiktoken
+unstructured
+langchain-huggingface
